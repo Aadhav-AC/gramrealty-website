@@ -100,10 +100,9 @@ section.band{padding:88px 0}
 .l-addr{font-weight:600}
 .l-city{color:var(--muted);font-size:15px}
 .l-spec{font-size:15px;color:var(--muted);margin-top:auto;padding-top:10px}
-.listing-cta{background:var(--marigold-soft);grid-column:span 3}
+.listing-cta{background:var(--marigold-soft)}
 .listing-cta:hover{background:#F8E6BE}
 .listing-cta .l-spec{font-weight:600;color:var(--forest);text-decoration:underline}
-@media (max-width:1100px){.listing-cta{grid-column:auto}}
 .source-note{font-size:14px;color:var(--muted);margin-top:16px}
 
 /* sold */
@@ -281,7 +280,7 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
   <div class="wrap">
     <div class="band-head rev-head">
       <h2>What clients say on Google</h2>
-      <div class="rev-score" aria-label="5.0 out of 5 stars from 55 Google reviews"><b>5.0</b><div><span class="stars" aria-hidden="true">★★★★★</span><small>55 Google reviews</small></div></div>
+      <div class="rev-score" id="rev-score" aria-label="5.0 out of 5 stars from 55 Google reviews"><b id="rev-rating">5.0</b><div><span class="stars" aria-hidden="true">★★★★★</span><small id="rev-count">55 Google reviews</small></div></div>
     </div>
     <div class="reviews" id="review-list"></div>
     <p class="rev-more"><a class="btn btn-forest" id="google-link" href="https://www.google.com/search?q=Gayathri+Ravichandran+Realm+Real+Estate+Professional+Katy+TX+reviews" target="_blank" rel="noopener">Read all reviews on Google</a></p>
@@ -383,31 +382,8 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 
 <script>
 /* ---------- Site data: update here (or swap for the HAR widget) ---------- */
-const LISTINGS = [
-  {status:"For sale", price:"$915,000", addr:"1010 McMurtry Ridge Dr", city:"Katy, TX 77494", spec:"4 bd · 4.5 ba · 4,427 sq ft", pending:true},
-  {status:"For sale", price:"$895,000", addr:"27618 Maverick Run Ln", city:"Fulshear, TX 77441", spec:"4 bd · 3.5 ba · 4,554 sq ft"},
-  {status:"For sale", price:"$825,500", addr:"2922 Fairmont Ridge Ln", city:"Katy, TX 77494", spec:"4 bd · 5 ba · 4,112 sq ft"},
-  {status:"For sale", price:"$825,000", addr:"27114 Ashford Sky Ln", city:"Katy, TX 77494", spec:"4 bd · 3.5 ba · 4,146 sq ft"},
-  {status:"For sale", price:"$500,000", addr:"28435 Eli Eagle St", city:"Katy, TX 77494", spec:"4 bd · 3.5 ba · 3,243 sq ft"},
-  {status:"For sale", price:"$499,950", addr:"21123 Dover Park Ln", city:"Katy, TX 77450", spec:"4 bd · 3 ba · 2,767 sq ft"},
-  {status:"For sale", price:"$350,000", addr:"000 FM 1489", city:"Brookshire, TX 77423", spec:"1.75 acres of land"},
-  {status:"For rent", price:"$3,450/mo", addr:"8206 Purple Cornflower Trl", city:"Katy, TX 77494", spec:"4 bd · 3.5 ba · 3,146 sq ft", rent:true},
-  {status:"For rent", price:"$2,999/mo", addr:"15311 Holloway Hills Trl", city:"Cypress, TX 77429", spec:"4 bd · 3.5 ba · 3,012 sq ft", rent:true}
-];
-/* Closed sales: neighborhood/city only, no street address or price (client privacy, Texas non-disclosure). */
-const SOLD = [
-  {date:"Nov 2026", place:"Richmond", detail:"4 bd · 3 ba · 3,242 sq ft", side:"buyer"},
-  {date:"Nov 2026", place:"Cypress", detail:"5 bd · 3 ba · 2,887 sq ft", side:"buyer"},
-  {date:"Oct 2026", place:"Katy", detail:"5 bd · 4 ba · 2,963 sq ft", side:"buyer"}
-];
-/* Google reviews (verbatim; long ones shortened with an ellipsis). Source: her Google Business Profile, Dec 2026. */
-const REVIEWS = [
-  {name:"Sunny P.", text:"Gayathri Ravichandran is truly an exceptional realtor. She sold our home in record time and at the highest price per square foot in the entire subdivision in what was supposed to be a slow market. Her attention to detail is unmatched.", when:"Sold a home"},
-  {name:"Sangeeta B.", text:"Moving from out of state and buying a house remotely was nerve-wracking, but Gayathri went above and beyond. She toured homes on video for us, caught details we would have missed, and handled all the local negotiations and closing details without a single hiccup.", when:"Bought a home remotely"},
-  {name:"Gopal N.", text:"We really lucked out with our choice of realtor to sell our home in Richmond TX. Gayathri Ravichandran is really one of a kind and we really feel blessed to have her on our side. She is absolutely the best.", when:"Sold a home in Richmond"},
-  {name:"Chanth K.", text:"Gayathri Ravichandran is the most professional and highly skilled realtor we have ever met!!! Her happy-to-help attitude gave us confidence and peace of mind from day one. She was very supportive until we find the right people to rent our house in Katy.", when:"Leased a home in Katy"},
-  {name:"Niveydan G R", text:"Gayathri Ravichandran was highly professional, respected our time and exactly understood our needs. Her market knowledge is extensive across the Houston area. She is highly responsive and goes above and beyond to find the right home and deal.", when:"Bought a home"}
-];
+/* Site data lives in data.json (refreshed weekly). These are the fallback copies used if it can't load. */
+let DATA = {"updated": "2026-12-21", "listings": [{"status": "For sale", "price": "$915,000", "addr": "1010 Mcmurtry Ridge Dr", "city": "Katy, TX 77494", "spec": "4 bd · 4.5 ba · 4,427 sq ft", "pending": true, "url": "https://www.har.com/web/gayathrirealtor/listing_detail/21933221"}, {"status": "For sale", "price": "$895,000", "addr": "27618 Maverick Run Ln", "city": "Fulshear, TX 77441", "spec": "4 bd · 3.5 ba · 4,554 sq ft", "url": "https://www.har.com/web/gayathrirealtor/listing_detail/94427588"}, {"status": "For sale", "price": "$825,500", "addr": "2922 Fairmont Ridge Ln", "city": "Katy, TX 77494", "spec": "4 bd · 5 ba · 4,112 sq ft", "url": "https://www.har.com/web/gayathrirealtor/listing_detail/49813818"}, {"status": "For sale", "price": "$825,000", "addr": "27114 Ashford Sky Ln", "city": "Katy, TX 77494", "spec": "4 bd · 3.5 ba · 4,146 sq ft", "url": "https://www.har.com/web/gayathrirealtor/listing_detail/24789134"}, {"status": "For sale", "price": "$500,000", "addr": "28435 Eli Eagle St", "city": "Katy, TX 77494", "spec": "4 bd · 3.5 ba · 3,243 sq ft", "url": "https://www.har.com/web/gayathrirealtor/listing_detail/81282227"}, {"status": "For sale", "price": "$499,950", "addr": "21123 Dover Park Ln", "city": "Katy, TX 77450", "spec": "4 bd · 3 ba · 2,767 sq ft", "url": "https://www.har.com/web/gayathrirealtor/listing_detail/10289404"}, {"status": "For sale", "price": "$350,000", "addr": "000 FM 1489", "city": "Brookshire, TX 77423", "spec": "1.75 acres of land", "url": "https://www.har.com/web/gayathrirealtor/listing_detail/48568355"}, {"status": "For rent", "price": "$3,450/mo", "addr": "8206 Purple Cornflower Trl", "city": "Katy, TX 77494", "spec": "4 bd · 3.5 ba · 3,146 sq ft", "rent": true, "url": "https://www.har.com/web/gayathrirealtor/listing_detail/32910265"}, {"status": "For rent", "price": "$3,100/mo", "addr": "9515 Magdeburg Ln", "city": "Cypress, TX 77433", "spec": "5 bd · 3 ba · 2,615 sq ft", "rent": true, "url": "https://www.har.com/web/gayathrirealtor/listing_detail/90335635"}, {"status": "For rent", "price": "$2,999/mo", "addr": "15311 Holloway Hills Trl", "city": "Cypress, TX 77429", "spec": "4 bd · 3.5 ba · 3,012 sq ft", "rent": true, "url": "https://www.har.com/web/gayathrirealtor/listing_detail/82619144"}], "sold": [{"date": "Nov 2026", "place": "Richmond", "detail": "4 bd · 3 ba · 3,242 sq ft", "side": "seller"}, {"date": "Nov 2026", "place": "Cypress", "detail": "5 bd · 3 ba · 2,887 sq ft", "side": "buyer"}, {"date": "Oct 2026", "place": "Cypress", "detail": "5 bd · 3 ba · 2,615 sq ft", "side": "buyer"}, {"date": "Oct 2026", "place": "Katy", "detail": "5 bd · 4 ba · 2,963 sq ft", "side": "buyer"}, {"date": "Aug 2026", "place": "Tomball", "detail": "4 bd · 3.5 ba · 3,644 sq ft", "side": "buyer"}, {"date": "Jul 2026", "place": "Katy", "detail": "4 bd · 3 ba · 2,492 sq ft", "side": "buyer"}], "reviews": {"rating": 5.0, "count": 55, "items": [{"name": "Sunny P.", "text": "Gayathri Ravichandran is truly an exceptional realtor. She sold our home in record time and at the highest price per square foot in the entire subdivision in what was supposed to be a slow market. Her attention to detail is unmatched.", "when": "Sold a home"}, {"name": "Sangeeta B.", "text": "Moving from out of state and buying a house remotely was nerve-wracking, but Gayathri went above and beyond. She toured homes on video for us, caught details we would have missed, and handled all the local negotiations and closing details without a single hiccup.", "when": "Bought a home remotely"}, {"name": "Gopal N.", "text": "We really lucked out with our choice of realtor to sell our home in Richmond TX. Gayathri Ravichandran is really one of a kind and we really feel blessed to have her on our side. She is absolutely the best.", "when": "Sold a home in Richmond"}, {"name": "Chanth K.", "text": "Gayathri Ravichandran is the most professional and highly skilled realtor we have ever met!!! Her happy-to-help attitude gave us confidence and peace of mind from day one. She was very supportive until we find the right people to rent our house in Katy.", "when": "Leased a home in Katy"}, {"name": "Niveydan G R", "text": "Gayathri Ravichandran was highly professional, respected our time and exactly understood our needs. Her market knowledge is extensive across the Houston area. She is highly responsive and goes above and beyond to find the right home and deal.", "when": "Bought a home"}]}};
 /* HubSpot form IDs: fill these in once the Realtor's HubSpot account is live. */
 const HUBSPOT_PORTAL_ID = "";
 const HUBSPOT_FORM_ID = "";
@@ -416,34 +392,50 @@ const HUBSPOT_FORM_ID = "";
 const HAR_PROFILE = "https://www.har.com/web/gayathrirealtor";
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
-const grid = document.getElementById("listing-grid");
-LISTINGS.forEach(l => {
-  const a = el("a", "listing"); a.href = HAR_PROFILE; a.target = "_blank"; a.rel = "noopener";
-  a.append(
-    el("span", "l-status" + (l.pending ? " pending" : l.rent ? " rent" : ""), l.pending ? "Under contract" : l.status),
-    el("span", "l-price", l.price), el("span", "l-addr", l.addr), el("span", "l-city", l.city), el("span", "l-spec", l.spec));
-  grid.append(a);
-});
-{ const cta = el("a", "listing listing-cta"); cta.href = "#contact";
+function render(d) {
+  const grid = document.getElementById("listing-grid"); grid.replaceChildren();
+  d.listings.forEach(l => {
+    const a = el("a", "listing"); a.href = l.url || HAR_PROFILE; a.target = "_blank"; a.rel = "noopener";
+    a.append(
+      el("span", "l-status" + (l.pending ? " pending" : l.rent ? " rent" : ""), l.pending ? "Under contract" : l.status),
+      el("span", "l-price", l.price), el("span", "l-addr", l.addr), el("span", "l-city", l.city), el("span", "l-spec", l.spec));
+    grid.append(a);
+  });
+  const cta = el("a", "listing listing-cta"); cta.href = "#contact";
   cta.append(el("span", "l-price", "Thinking of selling?"), el("span", "l-city", "Get a free pricing plan based on recent sales near you."), el("span", "l-spec", "Ask Gayathri"));
-  grid.append(cta); }
+  grid.append(cta);
+  fitCta();
 
-const sold = document.getElementById("sold-list");
-SOLD.forEach(s => {
-  const li = el("li");
-  const place = el("span", "s-place", s.place); place.append(el("small", null, s.detail));
-  li.append(el("span", "s-date", s.date), place, el("span", "s-side" + (s.side === "seller" ? " seller" : ""), s.side === "seller" ? "Represented seller" : "Represented buyer"));
-  sold.append(li);
-});
+  const sold = document.getElementById("sold-list"); sold.replaceChildren();
+  d.sold.forEach(s => {
+    const li = el("li");
+    const place = el("span", "s-place", s.place); place.append(el("small", null, s.detail));
+    li.append(el("span", "s-date", s.date), place, el("span", "s-side" + (s.side === "seller" ? " seller" : ""), s.side === "seller" ? "Represented seller" : "Represented buyer"));
+    sold.append(li);
+  });
 
-
-const revList = document.getElementById("review-list");
-REVIEWS.forEach(r => {
-  const art = el("article", "review"), f = el("footer");
-  f.append(el("strong", null, r.name), document.createTextNode(", " + r.when));
-  art.append(el("p", null, "\u201C" + r.text + "\u201D"), f);
-  revList.append(art);
-});
+  const rv = d.reviews, revList = document.getElementById("review-list"); revList.replaceChildren();
+  rv.items.forEach(r => {
+    const art = el("article", "review"), f = el("footer");
+    f.append(el("strong", null, r.name), document.createTextNode(", " + (r.when || "Google review")));
+    art.append(el("p", null, "\u201C" + r.text + "\u201D"), f);
+    revList.append(art);
+  });
+  const score = document.getElementById("rev-score");
+  score.setAttribute("aria-label", `${rv.rating.toFixed(1)} out of 5 stars from ${rv.count} Google reviews`);
+  document.getElementById("rev-rating").textContent = rv.rating.toFixed(1);
+  document.getElementById("rev-count").textContent = `${rv.count} Google reviews`;
+}
+/* The "Thinking of selling?" tile fills whatever is left of the last row. */
+function fitCta() {
+  const grid = document.getElementById("listing-grid"), cta = grid.querySelector(".listing-cta");
+  if (!cta) return;
+  const cols = getComputedStyle(grid).gridTemplateColumns.split(" ").length, rest = (grid.children.length - 1) % cols;
+  cta.style.gridColumn = rest ? `span ${cols - rest}` : "1 / -1";
+}
+addEventListener("resize", fitCta);
+render(DATA);
+fetch("data.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).then(d => { if (d && d.listings) { DATA = d; render(d); } }).catch(() => {});
 
 document.getElementById("yr").textContent = new Date().getFullYear();
 

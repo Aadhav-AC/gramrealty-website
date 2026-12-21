@@ -1,0 +1,158 @@
+{
+  "updated": "2026-12-21",
+  "listings": [
+    {
+      "status": "For sale",
+      "price": "$915,000",
+      "addr": "1010 Mcmurtry Ridge Dr",
+      "city": "Katy, TX 77494",
+      "spec": "4 bd · 4.5 ba · 4,427 sq ft",
+      "pending": true,
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/21933221"
+    },
+    {
+      "status": "For sale",
+      "price": "$895,000",
+      "addr": "27618 Maverick Run Ln",
+      "city": "Fulshear, TX 77441",
+      "spec": "4 bd · 3.5 ba · 4,554 sq ft",
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/94427588"
+    },
+    {
+      "status": "For sale",
+      "price": "$825,500",
+      "addr": "2922 Fairmont Ridge Ln",
+      "city": "Katy, TX 77494",
+      "spec": "4 bd · 5 ba · 4,112 sq ft",
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/49813818"
+    },
+    {
+      "status": "For sale",
+      "price": "$825,000",
+      "addr": "27114 Ashford Sky Ln",
+      "city": "Katy, TX 77494",
+      "spec": "4 bd · 3.5 ba · 4,146 sq ft",
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/24789134"
+    },
+    {
+      "status": "For sale",
+      "price": "$500,000",
+      "addr": "28435 Eli Eagle St",
+      "city": "Katy, TX 77494",
+      "spec": "4 bd · 3.5 ba · 3,243 sq ft",
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/81282227"
+    },
+    {
+      "status": "For sale",
+      "price": "$499,950",
+      "addr": "21123 Dover Park Ln",
+      "city": "Katy, TX 77450",
+      "spec": "4 bd · 3 ba · 2,767 sq ft",
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/10289404"
+    },
+    {
+      "status": "For sale",
+      "price": "$350,000",
+      "addr": "000 FM 1489",
+      "city": "Brookshire, TX 77423",
+      "spec": "1.75 acres of land",
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/48568355"
+    },
+    {
+      "status": "For rent",
+      "price": "$3,450/mo",
+      "addr": "8206 Purple Cornflower Trl",
+      "city": "Katy, TX 77494",
+      "spec": "4 bd · 3.5 ba · 3,146 sq ft",
+      "rent": true,
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/32910265"
+    },
+    {
+      "status": "For rent",
+      "price": "$3,100/mo",
+      "addr": "9515 Magdeburg Ln",
+      "city": "Cypress, TX 77433",
+      "spec": "5 bd · 3 ba · 2,615 sq ft",
+      "rent": true,
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/90335635"
+    },
+    {
+      "status": "For rent",
+      "price": "$2,999/mo",
+      "addr": "15311 Holloway Hills Trl",
+      "city": "Cypress, TX 77429",
+      "spec": "4 bd · 3.5 ba · 3,012 sq ft",
+      "rent": true,
+      "url": "https://www.har.com/web/gayathrirealtor/listing_detail/82619144"
+    }
+  ],
+  "sold": [
+    {
+      "date": "Nov 2026",
+      "place": "Richmond",
+      "detail": "4 bd · 3 ba · 3,242 sq ft",
+      "side": "seller"
+    },
+    {
+      "date": "Nov 2026",
+      "place": "Cypress",
+      "detail": "5 bd · 3 ba · 2,887 sq ft",
+      "side": "buyer"
+    },
+    {
+      "date": "Oct 2026",
+      "place": "Cypress",
+      "detail": "5 bd · 3 ba · 2,615 sq ft",
+      "side": "buyer"
+    },
+    {
+      "date": "Oct 2026",
+      "place": "Katy",
+      "detail": "5 bd · 4 ba · 2,963 sq ft",
+      "side": "buyer"
+    },
+    {
+      "date": "Aug 2026",
+      "place": "Tomball",
+      "detail": "4 bd · 3.5 ba · 3,644 sq ft",
+      "side": "buyer"
+    },
+    {
+      "date": "Jul 2026",
+      "place": "Katy",
+      "detail": "4 bd · 3 ba · 2,492 sq ft",
+      "side": "buyer"
+    }
+  ],
+  "reviews": {
+    "rating": 5.0,
+    "count": 55,
+    "items": [
+      {
+        "name": "Sunny P.",
+        "text": "Gayathri Ravichandran is truly an exceptional realtor. She sold our home in record time and at the highest price per square foot in the entire subdivision in what was supposed to be a slow market. Her attention to detail is unmatched.",
+        "when": "Sold a home"
+      },
+      {
+        "name": "Sangeeta B.",
+        "text": "Moving from out of state and buying a house remotely was nerve-wracking, but Gayathri went above and beyond. She toured homes on video for us, caught details we would have missed, and handled all the local negotiations and closing details without a single hiccup.",
+        "when": "Bought a home remotely"
+      },
+      {
+        "name": "Gopal N.",
+        "text": "We really lucked out with our choice of realtor to sell our home in Richmond TX. Gayathri Ravichandran is really one of a kind and we really feel blessed to have her on our side. She is absolutely the best.",
+        "when": "Sold a home in Richmond"
+      },
+      {
+        "name": "Chanth K.",
+        "text": "Gayathri Ravichandran is the most professional and highly skilled realtor we have ever met!!! Her happy-to-help attitude gave us confidence and peace of mind from day one. She was very supportive until we find the right people to rent our house in Katy.",
+        "when": "Leased a home in Katy"
+      },
+      {
+        "name": "Niveydan G R",
+        "text": "Gayathri Ravichandran was highly professional, respected our time and exactly understood our needs. Her market knowledge is extensive across the Houston area. She is highly responsive and goes above and beyond to find the right home and deal.",
+        "when": "Bought a home"
+      }
+    ]
+  }
+}
