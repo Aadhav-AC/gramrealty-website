@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gram Realty Group | Gayathri Ravichandran, Katy &amp; Fulshear REALTOR®</title>
+<meta name="claude:search" content="Marketing website draft for a Katy, Texas real estate team. Visitors browse current listings and recently closed homes, read about the agent, and send an inquiry through a contact form. Deep green and marigold design with a South Indian kolam drawing in the hero. Also called a realtor website or agent homepage.">
+<meta name="description" content="Gayathri Ravichandran and Gram Realty Group help families buy, sell and rent homes in Katy, Fulshear, Richmond, Cypress and Sugar Land. Tamil, Telugu, Malayalam and English.">
+<meta property="og:title" content="Gram Realty Group | Katy &amp; Fulshear homes">
+<meta property="og:description" content="Buy, sell or rent in Katy, Fulshear, Richmond, Cypress and Sugar Land with Gayathri Ravichandran.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4A3B'/%3E%3Cpath d='M16 6l10 10-10 10L6 16z' fill='none' stroke='%23E8A833' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23E8A833'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1E4A3B;
+  --forest-deep:#143528;
+  --leaf:#3F7A5E;
+  --mist:#EEF3EE;
+  --paper:#FBFCFA;
+  --ink:#1A2420;
+  --muted:#55625B;
+  --marigold:#E8A833;
+  --marigold-soft:#FBEFD5;
+  --line:#D5DED7;
+  --serif:"Young Serif", Georgia, serif;
+  --sans:"Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+p{margin:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--marigold);color:var(--ink);padding:8px 14px;border-radius:6px;z-index:10}
+.skip:focus{left:8px}
+
+/* header */
+.top{background:var(--forest-deep);color:#E5EEE8;font-size:15px}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+.top a{text-decoration:none}
+.top a:hover{text-decoration:underline}
+header.site{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:40px;height:40px;flex:none}
+.brand-name{font-family:var(--serif);font-size:23px;line-height:1}
+.brand-broker{display:block;font-size:14px;color:var(--muted);margin-top:4px;line-height:1.2}
+nav.main{display:flex;gap:26px;font-weight:500;font-size:16px}
+nav.main a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--marigold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px/1 var(--sans);padding:14px 22px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-gold{background:var(--marigold);color:var(--ink)}
+.btn-gold:hover{background:#F0B84E}
+.btn-line{border-color:currentColor}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn-forest{background:var(--forest);color:#fff}
+.btn-forest:hover{background:var(--forest-deep)}
+@media (max-width:860px){nav.main{display:none}}
+@media (max-width:620px){.top .email{display:none}header.site .btn{padding:11px 16px;font-size:15px}.brand-name{font-size:20px}}
+
+/* hero */
+.hero{background:var(--forest);color:#F3F7F4;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:72px 0 80px}
+.hero h1{font-size:clamp(42px,6.2vw,76px);color:#fff}
+.hero-lede{font-size:20px;line-height:1.55;max-width:34ch;margin-top:22px;color:#D8E5DD}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.18);font-size:15px;color:#C9DAD0}
+.hero-facts strong{color:#fff;font-weight:600}
+.kolam-box{position:relative;aspect-ratio:1;max-width:460px;justify-self:end;width:100%}
+.kolam-box svg{width:100%;height:100%}
+.kolam-cap{position:absolute;left:0;right:0;bottom:-34px;text-align:center;font-size:14px;color:#A9C2B4}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding:48px 0 64px}
+  .kolam-box{justify-self:center;max-width:300px;order:-1}
+  .kolam-cap{display:none}
+}
+
+/* sections */
+section.band{padding:88px 0}
+.band-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.band-head p{color:var(--muted);max-width:52ch}
+.mist{background:var(--mist)}
+
+/* listings */
+.listings{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.listing{background:var(--paper);padding:22px 22px 24px;display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.listing:hover{background:#fff}
+.listing:hover .l-addr{text-decoration:underline}
+.l-status{font-size:13px;font-weight:600;color:var(--leaf)}
+.l-status.pending{color:#9A6A12}
+.l-status.rent{color:#3C5D8A}
+.l-price{font-family:var(--serif);font-size:28px;line-height:1.1}
+.l-addr{font-weight:600}
+.l-city{color:var(--muted);font-size:15px}
+.l-spec{font-size:15px;color:var(--muted);margin-top:auto;padding-top:10px}
+.listing-cta{background:var(--marigold-soft);grid-column:span 3}
+.listing-cta:hover{background:#F8E6BE}
+.listing-cta .l-spec{font-weight:600;color:var(--forest);text-decoration:underline}
+@media (max-width:1100px){.listing-cta{grid-column:auto}}
+.source-note{font-size:14px;color:var(--muted);margin-top:16px}
+
+/* sold */
+.sold-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.sold-list li{display:grid;grid-template-columns:130px 1fr auto;gap:18px;align-items:baseline;padding:18px 4px;border-bottom:1px solid var(--line)}
+.s-date{color:var(--muted);font-size:15px}
+.s-place{font-family:var(--serif);font-size:22px}
+.s-place small{display:block;font-family:var(--sans);font-size:15px;color:var(--muted);margin-top:2px}
+.s-side{font-size:14px;font-weight:600;background:var(--marigold-soft);color:#6E4B0B;padding:5px 12px;border-radius:999px;white-space:nowrap}
+.s-side.seller{background:#DDEBE2;color:var(--forest)}
+@media (max-width:620px){.sold-list li{grid-template-columns:1fr auto}.s-date{grid-column:1/-1}}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.about-quote{font-family:var(--serif);font-size:clamp(26px,3vw,34px);line-height:1.3;color:var(--forest)}
+.about-body p+p{margin-top:16px}
+.about-body{color:#2C3833;max-width:60ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;color:var(--forest);line-height:1.1}
+.stat span{font-size:15px;color:var(--muted)}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:28px}}
+
+
+/* reviews */
+.rev-head{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.rev-score{display:flex;align-items:center;gap:14px;padding:14px 22px;border:1.5px solid var(--line);border-radius:14px;background:#fff}
+.rev-score b{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1;color:var(--forest)}
+.stars{color:var(--marigold);font-size:20px;letter-spacing:2px;line-height:1}
+.rev-score small{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px 40px;margin-top:8px}
+.review{border-top:3px solid var(--marigold);padding-top:18px}
+.review p{font-size:17px;line-height:1.6;color:#2C3833}
+.review footer{margin-top:14px;font-size:15px;color:var(--muted)}
+.review footer strong{color:var(--ink);font-weight:600}
+.rev-more{margin-top:32px}
+/* portrait */
+.portrait{width:100%;max-width:340px;aspect-ratio:1;border-radius:50% 50% 50% 12px;object-fit:cover;border:6px solid var(--marigold-soft);margin-bottom:28px}
+
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:12px}
+.area{padding:12px 20px;border:1.5px solid var(--forest);border-radius:999px;font-weight:500;color:var(--forest);background:var(--paper)}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.service h3{margin-bottom:10px}
+.service p{color:var(--muted)}
+.service-mark{width:36px;height:36px;margin-bottom:18px}
+@media (max-width:860px){.services{grid-template-columns:1fr;gap:32px}}
+
+/* contact */
+.contact{background:var(--forest-deep);color:#E7EFEA}
+.contact .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px}
+.contact h2{color:#fff}
+.contact-lede{margin-top:16px;color:#C3D4CA;max-width:40ch}
+.contact-direct{margin-top:32px;display:grid;gap:14px;font-size:18px}
+.contact-direct a{text-decoration:none;color:#fff;font-weight:600}
+.contact-direct a:hover{text-decoration:underline}
+.contact-direct span{display:block;font-size:14px;color:#A9C2B4;font-weight:400}
+form.lead{background:var(--paper);color:var(--ink);border-radius:16px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form.lead .full{grid-column:1/-1}
+form.lead label{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+form.lead input,form.lead select,form.lead textarea{width:100%;font:400 16px/1.4 var(--sans);padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+form.lead input:focus,form.lead select:focus,form.lead textarea:focus{outline:none;border-color:var(--forest);box-shadow:0 0 0 3px rgba(30,74,59,.18)}
+form.lead textarea{min-height:110px;resize:vertical}
+.consent{font-size:13px;color:var(--muted);line-height:1.5}
+.form-status{font-size:15px;font-weight:600}
+.form-status.ok{color:var(--leaf)}
+.form-status.err{color:#A3361F}
+.hp{position:absolute;left:-5000px}
+@media (max-width:860px){.contact .wrap{grid-template-columns:1fr;gap:40px}form.lead{grid-template-columns:1fr;padding:24px}}
+
+/* footer */
+footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+.foot h3{font-family:var(--sans);font-size:15px;font-weight:700;color:#fff;margin-bottom:10px}
+.foot a{color:#E4EDE7}
+.broker-line{font-family:var(--serif);font-size:21px;color:#fff;line-height:1.25}
+.legal{margin-top:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px}
+.legal a{font-weight:600}
+@media (max-width:860px){.foot{grid-template-columns:1fr;gap:28px}}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.kolam-line{animation:none!important;stroke-dashoffset:0!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="top">
+  <div class="wrap">
+    <span>Serving Katy, Fulshear, Richmond, Cypress and Sugar Land</span>
+    <span><a href="tel:+19139079894">913-907-9894</a> <span class="email">&nbsp;|&nbsp; <a href="mailto:gayathrirealtor@gmail.com">gayathrirealtor@gmail.com</a></span></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Gram Realty Group, home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#1E4A3B"/><path d="M20 8l12 12-12 12L8 20z" fill="none" stroke="#E8A833" stroke-width="2.6" stroke-linejoin="round"/><circle cx="20" cy="20" r="3" fill="#E8A833"/><circle cx="20" cy="4.5" r="1.6" fill="#E8A833"/><circle cx="20" cy="35.5" r="1.6" fill="#E8A833"/><circle cx="4.5" cy="20" r="1.6" fill="#E8A833"/><circle cx="35.5" cy="20" r="1.6" fill="#E8A833"/></svg>
+      <span><span class="brand-name">Gram Realty Group</span><span class="brand-broker">REALM Real Estate Professionals</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#listings">Listings</a>
+      <a href="#sold">Recently closed</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Areas</a>
+    </nav>
+    <a class="btn btn-forest" href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>A home that feels like your village.</h1>
+      <p class="hero-lede">Gayathri Ravichandran helps families buy, sell and rent across west Houston, from first showing to the last signature. In English, Tamil, Telugu or Malayalam.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#contact">Tell me what you're looking for</a>
+        <a class="btn btn-line" href="tel:+19139079894">Call 913-907-9894</a>
+      </div>
+      <div class="hero-facts">
+        <span><strong>5.0 / 5</strong> from 60 HAR client surveys</span>
+        <span><strong>HAR Platinum</strong> agent</span>
+        <span><strong>TX License</strong> #761369</span>
+      </div>
+    </div>
+    <div class="kolam-box">
+      <svg id="kolam" viewBox="0 0 400 400" role="img" aria-label="A kolam, the threshold drawing that welcomes people into a South Indian home"></svg>
+      <p class="kolam-cap">A kolam is drawn at the doorstep to welcome people home.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="listings">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>On the market now</h2>
+      <p>Homes Gayathri is listing today. Tap any home for photos, details and showing times on HAR.com.</p>
+    </div>
+    <!-- HAR listings: replace this grid with the HAR "Active and Sold Listings" widget code once it's generated from the Realtor's HAR account. -->
+    <div class="listings" id="listing-grid"></div>
+    <p class="source-note">Listing data from HAR.com. <a href="https://www.har.com/web/gayathrirealtor" rel="noopener" target="_blank">See every listing on HAR.com</a></p>
+  </div>
+</section>
+
+<section class="band mist" id="sold">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Recently closed</h2>
+      <p>Families Gayathri helped move recently. Texas doesn't publish sale prices, so we share the neighborhood and home instead.</p>
+    </div>
+    <ul class="sold-list" id="sold-list"></ul>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div><img class="portrait" src="gayathri.jpg" alt="Gayathri Ravichandran" width="340" height="340" loading="lazy">
+    <p class="about-quote">Gram means village. The goal is for every family to feel at home in their new neighborhood.</p></div>
+    <div class="about-body">
+      <p>I'm Gayathri Ravichandran, a REALTOR® with Gram Realty Group at REALM Real Estate Professionals in Katy. I help buyers, sellers, renters and landlords across Katy, Fulshear, Richmond, Cypress and Sugar Land.</p>
+      <p>I can walk you through schools, commutes, HOAs, MUD taxes and new-build contracts, so you can decide with confidence. When you're selling, I handle pricing, marketing and showings.</p>
+      <div class="stats">
+        <div class="stat"><b>5.0</b><span>Average rating, 60 HAR surveys</span></div>
+        <div class="stat"><b>4</b><span>Languages spoken</span></div>
+        <div class="stat"><b>13</b><span>HAR areas served</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="band mist" id="reviews">
+  <div class="wrap">
+    <div class="band-head rev-head">
+      <h2>What clients say on Google</h2>
+      <div class="rev-score" aria-label="5.0 out of 5 stars from 55 Google reviews"><b>5.0</b><div><span class="stars" aria-hidden="true">★★★★★</span><small>55 Google reviews</small></div></div>
+    </div>
+    <div class="reviews" id="review-list"></div>
+    <p class="rev-more"><a class="btn btn-forest" id="google-link" href="https://www.google.com/search?q=Gayathri+Ravichandran+Realm+Real+Estate+Professional+Katy+TX+reviews" target="_blank" rel="noopener">Read all reviews on Google</a></p>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="band-head"><h2>How I can help</h2></div>
+    <div class="services">
+      <div class="service">
+        <svg class="service-mark" viewBox="0 0 36 36" aria-hidden="true"><path d="M5 17L18 6l13 11v13H5z" fill="none" stroke="#1E4A3B" stroke-width="2.4" stroke-linejoin="round"/><circle cx="18" cy="20" r="3" fill="#E8A833"/></svg>
+        <h3>Buying</h3>
+        <p>Saved searches matched to your budget and school zone, honest advice on resale versus new construction, and tough negotiation on price and repairs.</p>
+      </div>
+      <div class="service">
+        <svg class="service-mark" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4l14 14-14 14L4 18z" fill="none" stroke="#1E4A3B" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 18h12M18 12v12" stroke="#E8A833" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>Selling</h3>
+        <p>A pricing plan built on nearby sales, professional photos and marketing on HAR and social media, and weekly updates on showings and feedback.</p>
+      </div>
+      <div class="service">
+        <svg class="service-mark" viewBox="0 0 36 36" aria-hidden="true"><circle cx="13" cy="18" r="7" fill="none" stroke="#1E4A3B" stroke-width="2.4"/><path d="M20 18h12M27 18v5M31 18v4" stroke="#1E4A3B" stroke-width="2.4" stroke-linecap="round"/><circle cx="13" cy="18" r="2.5" fill="#E8A833"/></svg>
+        <h3>Renting and leasing</h3>
+        <p>Help finding a rental while you get settled, and leasing support for owners who want qualified tenants in their Katy or Cypress homes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band mist" id="areas">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Where I work</h2>
+      <p>West and northwest Houston, including the HAR areas below.</p>
+    </div>
+    <div class="areas">
+      <span class="area">Katy</span><span class="area">Fulshear, South Brookshire and Simonton</span><span class="area">Richmond and north Fort Bend</span><span class="area">Cypress north</span><span class="area">Cypress south</span><span class="area">Bear Creek south</span><span class="area">Sugar Land</span><span class="area">Humble area west</span>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk about your move</h2>
+      <p class="contact-lede">Tell me a little about what you need. I'll get back to you soon.</p>
+      <div class="contact-direct">
+        <div><span>Call or text</span><a href="tel:+19139079894">913-907-9894</a></div>
+        <div><span>Email</span><a href="mailto:gayathrirealtor@gmail.com">gayathrirealtor@gmail.com</a></div>
+        <div><span>Office</span>24044 Cinco Village Blvd #150, Katy, TX 77494</div>
+      </div>
+    </div>
+    <!-- Lead form: posts to HubSpot's form submission endpoint when HUBSPOT_PORTAL_ID and HUBSPOT_FORM_ID are set below; otherwise it opens an email. -->
+    <form class="lead" id="lead-form" novalidate>
+      <div><label for="f-first">First name</label><input id="f-first" name="firstname" autocomplete="given-name" required></div>
+      <div><label for="f-last">Last name</label><input id="f-last" name="lastname" autocomplete="family-name"></div>
+      <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="full"><label for="f-need">I'm looking to</label>
+        <select id="f-need" name="looking_to">
+          <option>Buy a home</option><option>Sell my home</option><option>Buy and sell</option><option>Rent a home</option><option>Lease out my property</option><option>Just get advice</option>
+        </select>
+      </div>
+      <div class="full"><label for="f-msg">Anything else? Areas, budget, timeline</label><textarea id="f-msg" name="message"></textarea></div>
+      <input class="hp" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="consent full">By sending this, you agree that Gayathri may contact you by phone, text or email about your real estate needs. Your details stay private and are never shown on this site.</p>
+      <div class="full" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+        <button class="btn btn-forest" type="submit">Send to Gayathri</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <p class="broker-line">REALM Real Estate Professionals</p>
+        <p style="margin-top:8px">24044 Cinco Village Blvd #150, Katy, TX 77494</p>
+        <p style="margin-top:14px">Gayathri Ravichandran, REALTOR®, Gram Realty Group<br>TX License #761369 &nbsp;|&nbsp; <a href="tel:+19139079894">913-907-9894</a></p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <p><a href="#listings">Listings</a><br><a href="#sold">Recently closed</a><br><a href="#about">About Gayathri</a><br><a href="#reviews">Google reviews</a><br><a href="https://www.har.com/web/gayathrirealtor" target="_blank" rel="noopener">Ratings on HAR.com</a></p>
+      </div>
+      <div>
+        <h3>Texas consumer notices</h3>
+        <p><a id="iabs-link" href="https://www.trec.texas.gov/forms/information-about-brokerage-services" target="_blank" rel="noopener">Information About Brokerage Services</a><br><a href="https://www.trec.texas.gov/forms/consumer-protection-notice" target="_blank" rel="noopener">TREC Consumer Protection Notice</a></p>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="yr">2026</span> Gram Realty Group. All rights reserved.</span>
+      <span>Equal Housing Opportunity</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Site data: update here (or swap for the HAR widget) ---------- */
+const LISTINGS = [
+  {status:"For sale", price:"$915,000", addr:"1010 McMurtry Ridge Dr", city:"Katy, TX 77494", spec:"4 bd · 4.5 ba · 4,427 sq ft", pending:true},
+  {status:"For sale", price:"$895,000", addr:"27618 Maverick Run Ln", city:"Fulshear, TX 77441", spec:"4 bd · 3.5 ba · 4,554 sq ft"},
+  {status:"For sale", price:"$825,500", addr:"2922 Fairmont Ridge Ln", city:"Katy, TX 77494", spec:"4 bd · 5 ba · 4,112 sq ft"},
+  {status:"For sale", price:"$825,000", addr:"27114 Ashford Sky Ln", city:"Katy, TX 77494", spec:"4 bd · 3.5 ba · 4,146 sq ft"},
+  {status:"For sale", price:"$500,000", addr:"28435 Eli Eagle St", city:"Katy, TX 77494", spec:"4 bd · 3.5 ba · 3,243 sq ft"},
+  {status:"For sale", price:"$499,950", addr:"21123 Dover Park Ln", city:"Katy, TX 77450", spec:"4 bd · 3 ba · 2,767 sq ft"},
+  {status:"For sale", price:"$350,000", addr:"000 FM 1489", city:"Brookshire, TX 77423", spec:"1.75 acres of land"},
+  {status:"For rent", price:"$3,450/mo", addr:"8206 Purple Cornflower Trl", city:"Katy, TX 77494", spec:"4 bd · 3.5 ba · 3,146 sq ft", rent:true},
+  {status:"For rent", price:"$2,999/mo", addr:"15311 Holloway Hills Trl", city:"Cypress, TX 77429", spec:"4 bd · 3.5 ba · 3,012 sq ft", rent:true}
+];
+/* Closed sales: neighborhood/city only, no street address or price (client privacy, Texas non-disclosure). */
+const SOLD = [
+  {date:"Nov 2026", place:"Richmond", detail:"4 bd · 3 ba · 3,242 sq ft", side:"buyer"},
+  {date:"Nov 2026", place:"Cypress", detail:"5 bd · 3 ba · 2,887 sq ft", side:"buyer"},
+  {date:"Oct 2026", place:"Katy", detail:"5 bd · 4 ba · 2,963 sq ft", side:"buyer"}
+];
+/* Google reviews (verbatim; long ones shortened with an ellipsis). Source: her Google Business Profile, Dec 2026. */
+const REVIEWS = [
+  {name:"Sunny P.", text:"Gayathri Ravichandran is truly an exceptional realtor. She sold our home in record time and at the highest price per square foot in the entire subdivision in what was supposed to be a slow market. Her attention to detail is unmatched.", when:"Sold a home"},
+  {name:"Sangeeta B.", text:"Moving from out of state and buying a house remotely was nerve-wracking, but Gayathri went above and beyond. She toured homes on video for us, caught details we would have missed, and handled all the local negotiations and closing details without a single hiccup.", when:"Bought a home remotely"},
+  {name:"Gopal N.", text:"We really lucked out with our choice of realtor to sell our home in Richmond TX. Gayathri Ravichandran is really one of a kind and we really feel blessed to have her on our side. She is absolutely the best.", when:"Sold a home in Richmond"},
+  {name:"Chanth K.", text:"Gayathri Ravichandran is the most professional and highly skilled realtor we have ever met!!! Her happy-to-help attitude gave us confidence and peace of mind from day one. She was very supportive until we find the right people to rent our house in Katy.", when:"Leased a home in Katy"},
+  {name:"Niveydan G R", text:"Gayathri Ravichandran was highly professional, respected our time and exactly understood our needs. Her market knowledge is extensive across the Houston area. She is highly responsive and goes above and beyond to find the right home and deal.", when:"Bought a home"}
+];
+/* HubSpot form IDs: fill these in once the Realtor's HubSpot account is live. */
+const HUBSPOT_PORTAL_ID = "";
+const HUBSPOT_FORM_ID = "";
+/* ------------------------------------------------------------------------ */
+
+const HAR_PROFILE = "https://www.har.com/web/gayathrirealtor";
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+const grid = document.getElementById("listing-grid");
+LISTINGS.forEach(l => {
+  const a = el("a", "listing"); a.href = HAR_PROFILE; a.target = "_blank"; a.rel = "noopener";
+  a.append(
+    el("span", "l-status" + (l.pending ? " pending" : l.rent ? " rent" : ""), l.pending ? "Under contract" : l.status),
+    el("span", "l-price", l.price), el("span", "l-addr", l.addr), el("span", "l-city", l.city), el("span", "l-spec", l.spec));
+  grid.append(a);
+});
+{ const cta = el("a", "listing listing-cta"); cta.href = "#contact";
+  cta.append(el("span", "l-price", "Thinking of selling?"), el("span", "l-city", "Get a free pricing plan based on recent sales near you."), el("span", "l-spec", "Ask Gayathri"));
+  grid.append(cta); }
+
+const sold = document.getElementById("sold-list");
+SOLD.forEach(s => {
+  const li = el("li");
+  const place = el("span", "s-place", s.place); place.append(el("small", null, s.detail));
+  li.append(el("span", "s-date", s.date), place, el("span", "s-side" + (s.side === "seller" ? " seller" : ""), s.side === "seller" ? "Represented seller" : "Represented buyer"));
+  sold.append(li);
+});
+
+
+const revList = document.getElementById("review-list");
+REVIEWS.forEach(r => {
+  const art = el("article", "review"), f = el("footer");
+  f.append(el("strong", null, r.name), document.createTextNode(", " + r.when));
+  art.append(el("p", null, "\u201C" + r.text + "\u201D"), f);
+  revList.append(art);
+});
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* Kolam: dots in a diamond grid, each wrapped by a looping stroke. */
+(function drawKolam(){
+  const svg = document.getElementById("kolam"), NS = "http://www.w3.org/2000/svg";
+  const c = 200, step = 46, n = 3; // diamond of dots, radius n
+  const dots = [];
+  for (let i = -n; i <= n; i++) for (let j = -n; j <= n; j++) if (Math.abs(i) + Math.abs(j) <= n) dots.push([c + i * step, c + j * step]);
+  const g = document.createElementNS(NS, "g");
+    const r = step / 2;
+  let d = "";
+  // rounded square loops around each dot, overlapping neighbours to read as one woven line
+  dots.forEach(([x, y]) => {
+    const k = step * 0.66, q = k * 0.56;
+    d += `M${x - k} ${y} C${x - k} ${y - q} ${x - q} ${y - k} ${x} ${y - k} C${x + q} ${y - k} ${x + k} ${y - q} ${x + k} ${y} C${x + k} ${y + q} ${x + q} ${y + k} ${x} ${y + k} C${x - q} ${y + k} ${x - k} ${y + q} ${x - k} ${y} Z `;
+  });
+  // outer petals at the four tips
+  [[0,-1],[1,0],[0,1],[-1,0]].forEach(([dx,dy]) => {
+    const tx = c + dx * (n + .5) * step, ty = c + dy * (n + .5) * step;
+    const px = -dy, py = dx, w = r * 1.1, L = step * .9;
+    d += `M${tx - px * w} ${ty - py * w} Q${tx + dx * L} ${ty + dy * L} ${tx + px * w} ${ty + py * w} `;
+  });
+  const path = document.createElementNS(NS, "path");
+  path.setAttribute("d", d); path.setAttribute("fill", "none"); path.setAttribute("stroke", "#E8A833");
+  path.setAttribute("stroke-width", "2.6"); path.setAttribute("stroke-linecap", "round"); path.setAttribute("class", "kolam-line");
+  g.append(path);
+  dots.forEach(([x, y]) => { const ci = document.createElementNS(NS, "circle"); ci.setAttribute("cx", x); ci.setAttribute("cy", y); ci.setAttribute("r", 3.6); ci.setAttribute("fill", "#F6F1E4"); g.append(ci); });
+  svg.append(g);
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const len = path.getTotalLength();
+    path.style.strokeDasharray = len; path.style.strokeDashoffset = len;
+    path.animate([{strokeDashoffset: len}, {strokeDashoffset: 0}], {duration: 3200, easing: "cubic-bezier(.45,.05,.3,1)", fill: "forwards"});
+  }
+})();
+
+/* Lead form */
+const form = document.getElementById("lead-form"), statusEl = document.getElementById("form-status");
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  statusEl.className = "form-status"; statusEl.textContent = "";
+  if (form.company_website.value) return; // bot trap
+  if (!form.firstname.value.trim() || !form.email.checkValidity() || !form.email.value.trim()) {
+    statusEl.className = "form-status err"; statusEl.textContent = "Add your first name and a valid email so Gayathri can reply.";
+    (form.firstname.value.trim() ? form.email : form.firstname).focus(); return;
+  }
+  const data = Object.fromEntries(new FormData(form)); delete data.company_website;
+  if (!HUBSPOT_PORTAL_ID || !HUBSPOT_FORM_ID) {
+    const body = `Name: ${data.firstname} ${data.lastname}\nEmail: ${data.email}\nPhone: ${data.phone}\nLooking to: ${data.looking_to}\n\n${data.message}`;
+    location.href = `mailto:gayathrirealtor@gmail.com?subject=${encodeURIComponent("Website inquiry: " + data.looking_to)}&body=${encodeURIComponent(body)}`;
+    statusEl.className = "form-status ok"; statusEl.textContent = "Your email app is opening with your message.";
+    return;
+  }
+  const btn = form.querySelector("button"); btn.disabled = true; btn.textContent = "Sending…";
+  try {
+    const res = await fetch(`https://api.hsforms.com/submissions/v3/integration/submit/${HUBSPOT_PORTAL_ID}/${HUBSPOT_FORM_ID}`, {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({
+        fields: Object.entries(data).filter(([, v]) => v).map(([name, value]) => ({name, value})),
+        context: {pageUri: location.href, pageName: document.title}
+      })
+    });
+    if (!res.ok) throw new Error(res.status);
+    form.reset(); statusEl.className = "form-status ok"; statusEl.textContent = "Sent. Gayathri will be in touch soon.";
+  } catch {
+    statusEl.className = "form-status err"; statusEl.textContent = "That didn't go through. Call or text 913-907-9894, or try again.";
+  } finally { btn.disabled = false; btn.textContent = "Send to Gayathri"; }
+});
+</script>
+</body>
+</html>
