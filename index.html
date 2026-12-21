@@ -42,6 +42,8 @@ p{margin:0}
 .skip:focus{left:8px}
 
 /* header */
+.announce{background:var(--marigold);color:var(--ink);font-weight:600;text-align:center;padding:12px 20px}
+.announce[hidden]{display:none}
 .top{background:var(--forest-deep);color:#E5EEE8;font-size:15px}
 .top .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
 .top a{text-decoration:none}
@@ -160,6 +162,7 @@ section.band{padding:88px 0}
 .contact-direct{margin-top:32px;display:grid;gap:14px;font-size:18px}
 .contact-direct a{text-decoration:none;color:#fff;font-weight:600}
 .contact-direct a:hover{text-decoration:underline}
+.contact-direct .office{font-weight:400}
 .contact-direct span{display:block;font-size:14px;color:#A9C2B4;font-weight:400}
 form.lead{background:var(--paper);color:var(--ink);border-radius:16px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 form.lead .full{grid-column:1/-1}
@@ -190,10 +193,11 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<div class="announce" data-edit="announcement" hidden></div>
 <div class="top">
   <div class="wrap">
-    <span>Serving Katy, Fulshear, Richmond, Cypress and Sugar Land</span>
-    <span><a href="tel:+19139079894">913-907-9894</a> <span class="email">&nbsp;|&nbsp; <a href="mailto:gayathrirealtor@gmail.com">gayathrirealtor@gmail.com</a></span></span>
+    <span data-edit="serving">Serving Katy, Fulshear, Richmond, Cypress and Sugar Land</span>
+    <span><a href="tel:+19139079894" data-edit="phone">913-907-9894</a> <span class="email">&nbsp;|&nbsp; <a href="mailto:gayathrirealtor@gmail.com" data-edit="email">gayathrirealtor@gmail.com</a></span></span>
   </div>
 </div>
 
@@ -218,21 +222,21 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <h1>A home that feels like your village.</h1>
-      <p class="hero-lede">Gayathri Ravichandran helps families buy, sell and rent across west Houston, from first showing to the last signature. In English, Tamil, Telugu or Malayalam.</p>
+      <h1 data-edit="hero-title">A home that feels like your village.</h1>
+      <p class="hero-lede" data-edit="hero-intro">Gayathri Ravichandran helps families buy, sell and rent across west Houston, from first showing to the last signature. In English, Tamil, Telugu or Malayalam.</p>
       <div class="hero-cta">
-        <a class="btn btn-gold" href="#contact">Tell me what you're looking for</a>
-        <a class="btn btn-line" href="tel:+19139079894">Call 913-907-9894</a>
+        <a class="btn btn-gold" href="#contact" data-edit="hero-button">Tell me what you're looking for</a>
+        <a class="btn btn-line" href="tel:+19139079894">Call&nbsp;<span data-edit="phone">913-907-9894</span></a>
       </div>
       <div class="hero-facts">
-        <span><strong>5.0 / 5</strong> from 60 HAR client surveys</span>
-        <span><strong>HAR Platinum</strong> agent</span>
+        <span><strong data-edit="fact-rating">5.0 / 5</strong> <span data-edit="fact-rating-note">from 60 HAR client surveys</span></span>
+        <span><strong data-edit="fact-award">HAR Platinum</strong> <span data-edit="fact-award-note">agent</span></span>
         <span><strong>TX License</strong> #761369</span>
       </div>
     </div>
     <div class="kolam-box">
       <svg id="kolam" viewBox="0 0 400 400" role="img" aria-label="A kolam, the threshold drawing that welcomes people into a South Indian home"></svg>
-      <p class="kolam-cap">A kolam is drawn at the doorstep to welcome people home.</p>
+      <p class="kolam-cap" data-edit="kolam-caption">A kolam is drawn at the doorstep to welcome people home.</p>
     </div>
   </div>
 </section>
@@ -240,8 +244,8 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 <section class="band" id="listings">
   <div class="wrap">
     <div class="band-head">
-      <h2>On the market now</h2>
-      <p>Homes Gayathri is listing today. Tap any home for photos, details and showing times on HAR.com.</p>
+      <h2 data-edit="listings-title">On the market now</h2>
+      <p data-edit="listings-intro">Homes Gayathri is listing today. Tap any home for photos, details and showing times on HAR.com.</p>
     </div>
     <!-- HAR listings: replace this grid with the HAR "Active and Sold Listings" widget code once it's generated from the Realtor's HAR account. -->
     <div class="listings" id="listing-grid"></div>
@@ -252,8 +256,8 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 <section class="band mist" id="sold">
   <div class="wrap">
     <div class="band-head">
-      <h2>Recently closed</h2>
-      <p>Families Gayathri helped move recently. Texas doesn't publish sale prices, so we share the neighborhood and home instead.</p>
+      <h2 data-edit="sold-title">Recently closed</h2>
+      <p data-edit="sold-intro">Families Gayathri helped move recently. Texas doesn't publish sale prices, so we share the neighborhood and home instead.</p>
     </div>
     <ul class="sold-list" id="sold-list"></ul>
   </div>
@@ -261,15 +265,15 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 
 <section class="band" id="about">
   <div class="wrap about">
-    <div><img class="portrait" src="gayathri.jpg" alt="Gayathri Ravichandran" width="340" height="340" loading="lazy">
-    <p class="about-quote">Gram means village. The goal is for every family to feel at home in their new neighborhood.</p></div>
+    <div><img class="portrait" data-edit-photo="portrait" src="gayathri.jpg" alt="Gayathri Ravichandran" width="340" height="340" loading="lazy">
+    <p class="about-quote" data-edit="about-quote">Gram means village. The goal is for every family to feel at home in their new neighborhood.</p></div>
     <div class="about-body">
-      <p>I'm Gayathri Ravichandran, a REALTOR® with Gram Realty Group at REALM Real Estate Professionals in Katy. I help buyers, sellers, renters and landlords across Katy, Fulshear, Richmond, Cypress and Sugar Land.</p>
-      <p>I can walk you through schools, commutes, HOAs, MUD taxes and new-build contracts, so you can decide with confidence. When you're selling, I handle pricing, marketing and showings.</p>
+      <p data-edit="about-1">I'm Gayathri Ravichandran, a REALTOR® with Gram Realty Group at REALM Real Estate Professionals in Katy. I help buyers, sellers, renters and landlords across Katy, Fulshear, Richmond, Cypress and Sugar Land.</p>
+      <p data-edit="about-2">I can walk you through schools, commutes, HOAs, MUD taxes and new-build contracts, so you can decide with confidence. When you're selling, I handle pricing, marketing and showings.</p>
       <div class="stats">
-        <div class="stat"><b>5.0</b><span>Average rating, 60 HAR surveys</span></div>
-        <div class="stat"><b>4</b><span>Languages spoken</span></div>
-        <div class="stat"><b>13</b><span>HAR areas served</span></div>
+        <div class="stat"><b data-edit="stat-1">5.0</b><span data-edit="stat-1-note">Average rating, 60 HAR surveys</span></div>
+        <div class="stat"><b data-edit="stat-2">4</b><span data-edit="stat-2-note">Languages spoken</span></div>
+        <div class="stat"><b data-edit="stat-3">13</b><span data-edit="stat-3-note">HAR areas served</span></div>
       </div>
     </div>
   </div>
@@ -279,7 +283,7 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 <section class="band mist" id="reviews">
   <div class="wrap">
     <div class="band-head rev-head">
-      <h2>What clients say on Google</h2>
+      <h2 data-edit="reviews-title">What clients say on Google</h2>
       <div class="rev-score" id="rev-score" aria-label="5.0 out of 5 stars from 55 Google reviews"><b id="rev-rating">5.0</b><div><span class="stars" aria-hidden="true">★★★★★</span><small id="rev-count">55 Google reviews</small></div></div>
     </div>
     <div class="reviews" id="review-list"></div>
@@ -289,22 +293,22 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 
 <section class="band" id="services">
   <div class="wrap">
-    <div class="band-head"><h2>How I can help</h2></div>
+    <div class="band-head"><h2 data-edit="services-title">How I can help</h2></div>
     <div class="services">
       <div class="service">
         <svg class="service-mark" viewBox="0 0 36 36" aria-hidden="true"><path d="M5 17L18 6l13 11v13H5z" fill="none" stroke="#1E4A3B" stroke-width="2.4" stroke-linejoin="round"/><circle cx="18" cy="20" r="3" fill="#E8A833"/></svg>
-        <h3>Buying</h3>
-        <p>Saved searches matched to your budget and school zone, honest advice on resale versus new construction, and tough negotiation on price and repairs.</p>
+        <h3 data-edit="buying-title">Buying</h3>
+        <p data-edit="buying-text">Saved searches matched to your budget and school zone, honest advice on resale versus new construction, and tough negotiation on price and repairs.</p>
       </div>
       <div class="service">
         <svg class="service-mark" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4l14 14-14 14L4 18z" fill="none" stroke="#1E4A3B" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 18h12M18 12v12" stroke="#E8A833" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <h3>Selling</h3>
-        <p>A pricing plan built on nearby sales, professional photos and marketing on HAR and social media, and weekly updates on showings and feedback.</p>
+        <h3 data-edit="selling-title">Selling</h3>
+        <p data-edit="selling-text">A pricing plan built on nearby sales, professional photos and marketing on HAR and social media, and weekly updates on showings and feedback.</p>
       </div>
       <div class="service">
         <svg class="service-mark" viewBox="0 0 36 36" aria-hidden="true"><circle cx="13" cy="18" r="7" fill="none" stroke="#1E4A3B" stroke-width="2.4"/><path d="M20 18h12M27 18v5M31 18v4" stroke="#1E4A3B" stroke-width="2.4" stroke-linecap="round"/><circle cx="13" cy="18" r="2.5" fill="#E8A833"/></svg>
-        <h3>Renting and leasing</h3>
-        <p>Help finding a rental while you get settled, and leasing support for owners who want qualified tenants in their Katy or Cypress homes.</p>
+        <h3 data-edit="renting-title">Renting and leasing</h3>
+        <p data-edit="renting-text">Help finding a rental while you get settled, and leasing support for owners who want qualified tenants in their Katy or Cypress homes.</p>
       </div>
     </div>
   </div>
@@ -313,10 +317,10 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 <section class="band mist" id="areas">
   <div class="wrap">
     <div class="band-head">
-      <h2>Where I work</h2>
-      <p>West and northwest Houston, including the HAR areas below.</p>
+      <h2 data-edit="areas-title">Where I work</h2>
+      <p data-edit="areas-intro">West and northwest Houston, including the HAR areas below.</p>
     </div>
-    <div class="areas">
+    <div class="areas" data-edit-list="areas">
       <span class="area">Katy</span><span class="area">Fulshear, South Brookshire and Simonton</span><span class="area">Richmond and north Fort Bend</span><span class="area">Cypress north</span><span class="area">Cypress south</span><span class="area">Bear Creek south</span><span class="area">Sugar Land</span><span class="area">Humble area west</span>
     </div>
   </div>
@@ -325,12 +329,12 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
 <section class="band contact" id="contact">
   <div class="wrap">
     <div>
-      <h2>Let's talk about your move</h2>
-      <p class="contact-lede">Tell me a little about what you need. I'll get back to you soon.</p>
+      <h2 data-edit="contact-title">Let's talk about your move</h2>
+      <p class="contact-lede" data-edit="contact-intro">Tell me a little about what you need. I'll get back to you soon.</p>
       <div class="contact-direct">
-        <div><span>Call or text</span><a href="tel:+19139079894">913-907-9894</a></div>
-        <div><span>Email</span><a href="mailto:gayathrirealtor@gmail.com">gayathrirealtor@gmail.com</a></div>
-        <div><span>Office</span>24044 Cinco Village Blvd #150, Katy, TX 77494</div>
+        <div><span>Call or text</span><a href="tel:+19139079894" data-edit="phone">913-907-9894</a></div>
+        <div><span>Email</span><a href="mailto:gayathrirealtor@gmail.com" data-edit="email">gayathrirealtor@gmail.com</a></div>
+        <div><span>Office</span><b class="office" data-edit="office">24044 Cinco Village Blvd #150, Katy, TX 77494</b></div>
       </div>
     </div>
     <!-- Lead form: posts to HubSpot's form submission endpoint when HUBSPOT_PORTAL_ID and HUBSPOT_FORM_ID are set below; otherwise it opens an email. -->
@@ -361,8 +365,8 @@ footer.site{background:#0F271E;color:#B8CBBF;font-size:15px;padding:48px 0 40px}
     <div class="foot">
       <div>
         <p class="broker-line">REALM Real Estate Professionals</p>
-        <p style="margin-top:8px">24044 Cinco Village Blvd #150, Katy, TX 77494</p>
-        <p style="margin-top:14px">Gayathri Ravichandran, REALTOR®, Gram Realty Group<br>TX License #761369 &nbsp;|&nbsp; <a href="tel:+19139079894">913-907-9894</a></p>
+        <p style="margin-top:8px" data-edit="office">24044 Cinco Village Blvd #150, Katy, TX 77494</p>
+        <p style="margin-top:14px">Gayathri Ravichandran, REALTOR®, Gram Realty Group<br>TX License #761369 &nbsp;|&nbsp; <a href="tel:+19139079894" data-edit="phone">913-907-9894</a></p>
       </div>
       <div>
         <h3>Explore</h3>
@@ -389,6 +393,7 @@ const HUBSPOT_PORTAL_ID = "";
 const HUBSPOT_FORM_ID = "";
 /* ------------------------------------------------------------------------ */
 
+const contactText = k => document.querySelector(`[data-edit="${k}"]`).textContent.trim();
 const HAR_PROFILE = "https://www.har.com/web/gayathrirealtor";
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
@@ -485,7 +490,7 @@ form.addEventListener("submit", async e => {
   const data = Object.fromEntries(new FormData(form)); delete data.company_website;
   if (!HUBSPOT_PORTAL_ID || !HUBSPOT_FORM_ID) {
     const body = `Name: ${data.firstname} ${data.lastname}\nEmail: ${data.email}\nPhone: ${data.phone}\nLooking to: ${data.looking_to}\n\n${data.message}`;
-    location.href = `mailto:gayathrirealtor@gmail.com?subject=${encodeURIComponent("Website inquiry: " + data.looking_to)}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:${contactText("email")}?subject=${encodeURIComponent("Website inquiry: " + data.looking_to)}&body=${encodeURIComponent(body)}`;
     statusEl.className = "form-status ok"; statusEl.textContent = "Your email app is opening with your message.";
     return;
   }
@@ -501,7 +506,7 @@ form.addEventListener("submit", async e => {
     if (!res.ok) throw new Error(res.status);
     form.reset(); statusEl.className = "form-status ok"; statusEl.textContent = "Sent. Gayathri will be in touch soon.";
   } catch {
-    statusEl.className = "form-status err"; statusEl.textContent = "That didn't go through. Call or text 913-907-9894, or try again.";
+    statusEl.className = "form-status err"; statusEl.textContent = `That didn't go through. Call or text ${contactText("phone")}, or try again.`;
   } finally { btn.disabled = false; btn.textContent = "Send to Gayathri"; }
 });
 </script>

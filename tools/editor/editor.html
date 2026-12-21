@@ -1,0 +1,24 @@
+<div class="e-bar"><div class="in">
+  <div class="who"><b>Website editor</b><span class="st" id="e-status" role="status">Loading saved edits…</span></div>
+  <button class="e-b" id="e-preview" type="button" aria-pressed="false">Preview</button>
+  <button class="e-b main" id="e-changes" type="button">Changes (0)</button>
+</div></div>
+<div class="e-tip" id="e-tip">Tap any outlined text or the photo to change it. The live site stays the same until you ask Claude to publish.</div>
+<div class="e-toast" id="e-toast" role="status" hidden></div>
+<input type="file" id="e-file" accept="image/*" hidden>
+<dialog class="e-dlg" id="e-list" aria-labelledby="e-list-h"><div class="pad">
+  <h2 id="e-list-h">Your changes</h2>
+  <p id="e-none">Nothing has changed yet. Tap any outlined text to start.</p>
+  <ul id="e-items"></ul>
+  <div class="e-send" id="e-send">When it looks right, send Claude this message in your project:
+    <q id="e-msg">Publish my website edits</q>
+    <div class="row"><button class="e-b main" id="e-copy" type="button">Copy message</button></div>
+  </div>
+  <div class="row"><button class="e-b" id="e-close" type="button">Back to editing</button><button class="e-b" id="e-all" type="button">Undo everything</button></div>
+</div></dialog>
+<dialog class="e-dlg" id="e-photo" aria-labelledby="e-photo-h"><div class="pad">
+  <h2 id="e-photo-h">Position the photo</h2><p>Drag the picture to move it.</p>
+  <canvas class="e-crop" id="e-canvas" width="680" height="680"></canvas>
+  <label for="e-zoom">Zoom</label><input type="range" id="e-zoom" min="1" max="3" step="0.01" value="1">
+  <div class="row"><button class="e-b main" id="e-use" type="button">Use this photo</button><button class="e-b" id="e-cancel" type="button">Cancel</button></div>
+</div></dialog>
