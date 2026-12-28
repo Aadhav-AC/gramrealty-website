@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "listings": [
     {
       "status": "For sale",
@@ -126,8 +126,13 @@
   ],
   "reviews": {
     "rating": 5.0,
-    "count": 55,
+    "count": 56,
     "items": [
+      {
+        "name": "Shivaranjane S.",
+        "text": "We had a wonderful experience working with Gayathri Ravichandran. She was very professional, friendly, patient, and supportive throughout the entire home-buying process. She understood our requirements, guided us at every step, and made the entire process smooth and stress-free.",
+        "when": "Google review"
+      },
       {
         "name": "Sunny P.",
         "text": "Gayathri Ravichandran is truly an exceptional realtor. She sold our home in record time and at the highest price per square foot in the entire subdivision in what was supposed to be a slow market. Her attention to detail is unmatched.",
